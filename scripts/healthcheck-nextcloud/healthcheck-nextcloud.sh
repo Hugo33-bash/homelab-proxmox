@@ -10,8 +10,8 @@
 # ============ CONFIGURACIÓN: rellena con tus datos ============
 
 # URLs a comprobar (ajusta si usas otro dominio/puerto)
-NEXTCLOUD_URL="https://minextcloud2.duckdns.org/status.php"
-COLLABORA_URL="https://minextcloud2-docx01.duckdns.org/hosting/discovery"
+NEXTCLOUD_URL="https://midominio.org/status.php"
+COLLABORA_URL="https://midominio.org/hosting/discovery"
 
 # Destinatario del aviso
 EMAIL_TO="tu-correo@gmail.com"
